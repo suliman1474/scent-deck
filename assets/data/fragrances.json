@@ -1,0 +1,2634 @@
+{
+  "version": 1,
+  "fragrances": [
+    {
+      "id": "sauvage-elixir",
+      "name": "Sauvage Elixir",
+      "brand": "Dior",
+      "concentration": "Parfum",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1B263B",
+      "topNotes": [
+        "Bergamot",
+        "Spices"
+      ],
+      "middleNotes": [
+        "Lavender",
+        "Nutmeg"
+      ],
+      "baseNotes": [
+        "Amber",
+        "Woody notes"
+      ],
+      "occasions": [
+        "Casual",
+        "NightOut",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 28,
+      "projection": 5
+    },
+    {
+      "id": "bleu-de-chanel",
+      "name": "Bleu de Chanel",
+      "brand": "Chanel",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#0D1B2A",
+      "topNotes": [
+        "Citrus",
+        "Mint"
+      ],
+      "middleNotes": [
+        "Ginger",
+        "Nutmeg"
+      ],
+      "baseNotes": [
+        "Incense",
+        "Cedar",
+        "Sandalwood"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Formal"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 4
+    },
+    {
+      "id": "aventus",
+      "name": "Aventus",
+      "brand": "Creed",
+      "concentration": "EDP",
+      "scentFamily": "Fresh",
+      "accentHex": "#1A3A2A",
+      "topNotes": [
+        "Pineapple",
+        "Bergamot",
+        "Blackcurrant"
+      ],
+      "middleNotes": [
+        "Birch",
+        "Patchouli",
+        "Jasmine"
+      ],
+      "baseNotes": [
+        "Musk",
+        "Oakmoss",
+        "Vanilla"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 25,
+      "projection": 5
+    },
+    {
+      "id": "acqua-di-gio-profondo",
+      "name": "Acqua di Gio Profondo",
+      "brand": "Giorgio Armani",
+      "concentration": "EDP",
+      "scentFamily": "Fresh",
+      "accentHex": "#0A3D4A",
+      "topNotes": [
+        "Marine notes",
+        "Bergamot"
+      ],
+      "middleNotes": [
+        "Rosemary",
+        "Lavender"
+      ],
+      "baseNotes": [
+        "Mineral notes",
+        "Patchouli"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 30,
+      "projection": 4
+    },
+    {
+      "id": "y-edp",
+      "name": "Y",
+      "brand": "Yves Saint Laurent",
+      "concentration": "EDP",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1C2833",
+      "topNotes": [
+        "Apple",
+        "Ginger"
+      ],
+      "middleNotes": [
+        "Sage",
+        "Geranium"
+      ],
+      "baseNotes": [
+        "Tonka",
+        "Cedar",
+        "Vetiver"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Date"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 28,
+      "projection": 4
+    },
+    {
+      "id": "explorer",
+      "name": "Explorer",
+      "brand": "Montblanc",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#2C1810",
+      "topNotes": [
+        "Bergamot",
+        "Pink Pepper"
+      ],
+      "middleNotes": [
+        "Vetiver",
+        "Patchouli"
+      ],
+      "baseNotes": [
+        "Akigalawood",
+        "Cocoa"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 25,
+      "projection": 4
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "brand": "Dolce & Gabbana",
+      "concentration": "EDT",
+      "scentFamily": "Fresh",
+      "accentHex": "#4A90A4",
+      "topNotes": [
+        "Sicilian Lemon",
+        "Apple"
+      ],
+      "middleNotes": [
+        "Jasmine",
+        "Bamboo"
+      ],
+      "baseNotes": [
+        "Cedar",
+        "Musk",
+        "Amber"
+      ],
+      "occasions": [
+        "Casual"
+      ],
+      "idealTempMinC": 15,
+      "idealTempMaxC": 32,
+      "projection": 3
+    },
+    {
+      "id": "eros",
+      "name": "Eros",
+      "brand": "Versace",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1A3A6E",
+      "topNotes": [
+        "Mint",
+        "Green Apple",
+        "Lemon"
+      ],
+      "middleNotes": [
+        "Tonka",
+        "Geranium"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Vetiver",
+        "Oakmoss"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Casual"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 28,
+      "projection": 4
+    },
+    {
+      "id": "spicebomb-extreme",
+      "name": "Spicebomb Extreme",
+      "brand": "Viktor & Rolf",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#3D1A12",
+      "topNotes": [
+        "Tobacco",
+        "Pink Pepper"
+      ],
+      "middleNotes": [
+        "Cinnamon",
+        "Saffron"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Tobacco absolute"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Formal"
+      ],
+      "idealTempMinC": 2,
+      "idealTempMaxC": 18,
+      "projection": 5
+    },
+    {
+      "id": "the-one-edp",
+      "name": "The One",
+      "brand": "Dolce & Gabbana",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#4A3728",
+      "topNotes": [
+        "Grapefruit",
+        "Coriander"
+      ],
+      "middleNotes": [
+        "Orange Blossom",
+        "Cardamom"
+      ],
+      "baseNotes": [
+        "Amber",
+        "Cedar",
+        "Tobacco"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 4
+    },
+    {
+      "id": "ombre-leather",
+      "name": "Ombre Leather",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#2B1A14",
+      "topNotes": [
+        "Cardamom"
+      ],
+      "middleNotes": [
+        "Leather",
+        "Jasmine Sambac"
+      ],
+      "baseNotes": [
+        "Amber",
+        "Moss",
+        "Patchouli"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 24,
+      "projection": 5
+    },
+    {
+      "id": "oud-wood",
+      "name": "Oud Wood",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Oud",
+      "accentHex": "#3A2A1A",
+      "topNotes": [
+        "Rosewood",
+        "Cardamom"
+      ],
+      "middleNotes": [
+        "Oud",
+        "Sandalwood"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Tonka",
+        "Amber"
+      ],
+      "occasions": [
+        "NightOut",
+        "Formal",
+        "Date"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 20,
+      "projection": 4
+    },
+    {
+      "id": "tobacco-vanille",
+      "name": "Tobacco Vanille",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Gourmand",
+      "accentHex": "#5C3A1E",
+      "topNotes": [
+        "Tobacco Leaf",
+        "Spices"
+      ],
+      "middleNotes": [
+        "Vanilla",
+        "Cacao"
+      ],
+      "baseNotes": [
+        "Dried Fruits",
+        "Woody notes"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Formal"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 18,
+      "projection": 5
+    },
+    {
+      "id": "noir-extreme",
+      "name": "Noir Extreme",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#1A1210",
+      "topNotes": [
+        "Cardamom",
+        "Nutmeg",
+        "Saffron"
+      ],
+      "middleNotes": [
+        "Kulfi",
+        "Rose",
+        "Orange Flower"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Amber",
+        "Sandalwood"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date"
+      ],
+      "idealTempMinC": 2,
+      "idealTempMaxC": 20,
+      "projection": 4
+    },
+    {
+      "id": "layton",
+      "name": "Layton",
+      "brand": "Parfums de Marly",
+      "concentration": "EDP",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1E3A5F",
+      "topNotes": [
+        "Apple",
+        "Lavender",
+        "Bergamot"
+      ],
+      "middleNotes": [
+        "Geranium",
+        "Violet",
+        "Jasmine"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Cardamom",
+        "Sandalwood",
+        "Pepper"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Date"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 5
+    },
+    {
+      "id": "pegasus",
+      "name": "Pegasus",
+      "brand": "Parfums de Marly",
+      "concentration": "EDP",
+      "scentFamily": "Gourmand",
+      "accentHex": "#E8E0D0",
+      "topNotes": [
+        "Bergamot",
+        "Heliotrope"
+      ],
+      "middleNotes": [
+        "Bitter Almond",
+        "Jasmine"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Sandalwood",
+        "Amber"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 4
+    },
+    {
+      "id": "herod",
+      "name": "Herod",
+      "brand": "Parfums de Marly",
+      "concentration": "EDP",
+      "scentFamily": "Gourmand",
+      "accentHex": "#4A2010",
+      "topNotes": [
+        "Cinnamon",
+        "Pepper",
+        "Osmanthus"
+      ],
+      "middleNotes": [
+        "Tobacco",
+        "Incense"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Cedar",
+        "Vetiver"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 18,
+      "projection": 5
+    },
+    {
+      "id": "baccarat-rouge-540",
+      "name": "Baccarat Rouge 540",
+      "brand": "Maison Francis Kurkdjian",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#C9A227",
+      "topNotes": [
+        "Saffron",
+        "Jasmine"
+      ],
+      "middleNotes": [
+        "Amberwood",
+        "Cedar"
+      ],
+      "baseNotes": [
+        "Fir Resin",
+        "Musk"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Formal"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 5
+    },
+    {
+      "id": "gentle-fluidity-gold",
+      "name": "Gentle Fluidity Gold",
+      "brand": "Maison Francis Kurkdjian",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#C4A35A",
+      "topNotes": [
+        "Juniper",
+        "Nutmeg"
+      ],
+      "middleNotes": [
+        "Coriander",
+        "Musks"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Iso E Super"
+      ],
+      "occasions": [
+        "Office",
+        "Date",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "another-13",
+      "name": "Another 13",
+      "brand": "Le Labo",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#F5F0E8",
+      "topNotes": [
+        "Ambroxan",
+        "Jasmine"
+      ],
+      "middleNotes": [
+        "Moss",
+        "Ambrette"
+      ],
+      "baseNotes": [
+        "Pear",
+        "Iso E Super"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 26,
+      "projection": 3
+    },
+    {
+      "id": "santal-33",
+      "name": "Santal 33",
+      "brand": "Le Labo",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#C4B59A",
+      "topNotes": [
+        "Cardamom",
+        "Violet",
+        "Iris"
+      ],
+      "middleNotes": [
+        "Ambrox",
+        "Cedar",
+        "Papyrus"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Leather",
+        "Amber"
+      ],
+      "occasions": [
+        "Casual",
+        "Office",
+        "Date"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 4
+    },
+    {
+      "id": "black-afgano",
+      "name": "Black Afgano",
+      "brand": "Nasomatto",
+      "concentration": "Extrait",
+      "scentFamily": "Oud",
+      "accentHex": "#0A0A0A",
+      "topNotes": [
+        "Cannabis",
+        "Green notes"
+      ],
+      "middleNotes": [
+        "Coffee",
+        "Tobacco",
+        "Resins"
+      ],
+      "baseNotes": [
+        "Oud",
+        "Incense",
+        "Woods"
+      ],
+      "occasions": [
+        "NightOut"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 18,
+      "projection": 5
+    },
+    {
+      "id": "interlude-man",
+      "name": "Interlude Man",
+      "brand": "Amouage",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#2F4F3A",
+      "topNotes": [
+        "Oregano",
+        "Pepper",
+        "Bergamot"
+      ],
+      "middleNotes": [
+        "Incense",
+        "Opoponax",
+        "Amber"
+      ],
+      "baseNotes": [
+        "Leather",
+        "Sandalwood",
+        "Agarwood"
+      ],
+      "occasions": [
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 18,
+      "projection": 5
+    },
+    {
+      "id": "reflection-man",
+      "name": "Reflection Man",
+      "brand": "Amouage",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#E8E8E0",
+      "topNotes": [
+        "Rosemary",
+        "Pink Pepper",
+        "Petitgrain"
+      ],
+      "middleNotes": [
+        "Neroli",
+        "Jasmine",
+        "Orris"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Vetiver",
+        "Musk"
+      ],
+      "occasions": [
+        "Office",
+        "Formal",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 26,
+      "projection": 3
+    },
+    {
+      "id": "green-irish-tweed",
+      "name": "Green Irish Tweed",
+      "brand": "Creed",
+      "concentration": "EDP",
+      "scentFamily": "Fresh",
+      "accentHex": "#2D5A27",
+      "topNotes": [
+        "Lemon",
+        "Verbena"
+      ],
+      "middleNotes": [
+        "Iris",
+        "Violet Leaf"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Ambergris"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Formal"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 4
+    },
+    {
+      "id": "silver-mountain-water",
+      "name": "Silver Mountain Water",
+      "brand": "Creed",
+      "concentration": "EDT",
+      "scentFamily": "Fresh",
+      "accentHex": "#A8C5D4",
+      "topNotes": [
+        "Bergamot",
+        "Mandarin"
+      ],
+      "middleNotes": [
+        "Green Tea",
+        "Blackcurrant"
+      ],
+      "baseNotes": [
+        "Musk",
+        "Sandalwood",
+        "Petitgrain"
+      ],
+      "occasions": [
+        "Office",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 3
+    },
+    {
+      "id": "millesime-imperial",
+      "name": "Millesime Imperial",
+      "brand": "Creed",
+      "concentration": "EDT",
+      "scentFamily": "Fresh",
+      "accentHex": "#D4AF37",
+      "topNotes": [
+        "Bergamot",
+        "Mandarin",
+        "Sea Salt"
+      ],
+      "middleNotes": [
+        "Iris",
+        "Marine notes"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Musk",
+        "Ambergris"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 28,
+      "projection": 4
+    },
+    {
+      "id": "cedrat-boise",
+      "name": "Cedrat Boise",
+      "brand": "Mancera",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#C8A96E",
+      "topNotes": [
+        "Lemon",
+        "Blackcurrant",
+        "Aquatic notes"
+      ],
+      "middleNotes": [
+        "Patchouli",
+        "Spices"
+      ],
+      "baseNotes": [
+        "Cedar",
+        "Leather",
+        "Vanilla",
+        "Musk"
+      ],
+      "occasions": [
+        "Casual",
+        "Office",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 28,
+      "projection": 4
+    },
+    {
+      "id": "red-tobacco",
+      "name": "Red Tobacco",
+      "brand": "Mancera",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#8B1E1E",
+      "topNotes": [
+        "Cinnamon",
+        "White Peach",
+        "Incense"
+      ],
+      "middleNotes": [
+        "Tobacco Leaf",
+        "Oud",
+        "Spices"
+      ],
+      "baseNotes": [
+        "Patchouli",
+        "Amber",
+        "Vanilla",
+        "Musk"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 18,
+      "projection": 5
+    },
+    {
+      "id": "instant-crush",
+      "name": "Instant Crush",
+      "brand": "Mancera",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#D4A0A0",
+      "topNotes": [
+        "Saffron",
+        "Blood Orange"
+      ],
+      "middleNotes": [
+        "Rose",
+        "Jasmine",
+        "Hedione"
+      ],
+      "baseNotes": [
+        "Ambergris",
+        "Vanilla",
+        "Sandalwood"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 4
+    },
+    {
+      "id": "naxos",
+      "name": "Naxos",
+      "brand": "Xerjoff",
+      "concentration": "EDP",
+      "scentFamily": "Aromatic",
+      "accentHex": "#F5E6C8",
+      "topNotes": [
+        "Bergamot",
+        "Lemon",
+        "Lavender"
+      ],
+      "middleNotes": [
+        "Honey",
+        "Cinnamon",
+        "Cashmeran"
+      ],
+      "baseNotes": [
+        "Tobacco Leaf",
+        "Vanilla",
+        "Tonka"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 5
+    },
+    {
+      "id": "erba-pura",
+      "name": "Erba Pura",
+      "brand": "Xerjoff",
+      "concentration": "EDP",
+      "scentFamily": "Fresh",
+      "accentHex": "#E8F5E0",
+      "topNotes": [
+        "Sicilian Orange",
+        "Calabrian Bergamot",
+        "Sicilian Lemon"
+      ],
+      "middleNotes": [
+        "Fruity notes"
+      ],
+      "baseNotes": [
+        "White Musk",
+        "Madagascar Vanilla",
+        "Amber"
+      ],
+      "occasions": [
+        "Casual",
+        "Date"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 30,
+      "projection": 4
+    },
+    {
+      "id": "alexandria-ii",
+      "name": "Alexandria II",
+      "brand": "Xerjoff",
+      "concentration": "Parfum",
+      "scentFamily": "Oud",
+      "accentHex": "#2A1A0A",
+      "topNotes": [
+        "Lavender",
+        "Cinnamon",
+        "Apple"
+      ],
+      "middleNotes": [
+        "Rose",
+        "Lily-of-the-Valley",
+        "Orris"
+      ],
+      "baseNotes": [
+        "Oud",
+        "Sandalwood",
+        "Cedar",
+        "Musk"
+      ],
+      "occasions": [
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 20,
+      "projection": 5
+    },
+    {
+      "id": "megamare",
+      "name": "Megamare",
+      "brand": "Orto Parisi",
+      "concentration": "Parfum",
+      "scentFamily": "Fresh",
+      "accentHex": "#0A2A3A",
+      "topNotes": [
+        "Bergamot",
+        "Lemon",
+        "Calone"
+      ],
+      "middleNotes": [
+        "Jasmine",
+        "Heliotrope"
+      ],
+      "baseNotes": [
+        "Musk",
+        "Ambergris",
+        "Woody notes"
+      ],
+      "occasions": [
+        "Casual"
+      ],
+      "idealTempMinC": 15,
+      "idealTempMaxC": 32,
+      "projection": 5
+    },
+    {
+      "id": "philosykos",
+      "name": "Philosykos",
+      "brand": "Diptyque",
+      "concentration": "EDT",
+      "scentFamily": "Woody",
+      "accentHex": "#6B8F5E",
+      "topNotes": [
+        "Fig Leaf",
+        "Fig Tree"
+      ],
+      "middleNotes": [
+        "Coconut",
+        "Green notes"
+      ],
+      "baseNotes": [
+        "Woody notes",
+        "Cedar"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 28,
+      "projection": 3
+    },
+    {
+      "id": "tam-dao",
+      "name": "Tam Dao",
+      "brand": "Diptyque",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#C4B090",
+      "topNotes": [
+        "Rosewood",
+        "Myrtle"
+      ],
+      "middleNotes": [
+        "Sandalwood",
+        "Cedar"
+      ],
+      "baseNotes": [
+        "Amber",
+        "Musk"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Formal"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "orpheon",
+      "name": "Orpheon",
+      "brand": "Diptyque",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#2A2A32",
+      "topNotes": [
+        "Juniper",
+        "Cedar"
+      ],
+      "middleNotes": [
+        "Jasmine",
+        "Iris"
+      ],
+      "baseNotes": [
+        "Tonka",
+        "Woody notes"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Office"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "gypsy-water",
+      "name": "Gypsy Water",
+      "brand": "Byredo",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#F0E8D8",
+      "topNotes": [
+        "Bergamot",
+        "Lemon",
+        "Pepper",
+        "Juniper"
+      ],
+      "middleNotes": [
+        "Incense",
+        "Pine Needles",
+        "Orris"
+      ],
+      "baseNotes": [
+        "Amber",
+        "Vanilla",
+        "Sandalwood"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "bal-dafrique",
+      "name": "Bal d Afrique",
+      "brand": "Byredo",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#D4C4A0",
+      "topNotes": [
+        "African Marigold",
+        "Bergamot",
+        "Lemon"
+      ],
+      "middleNotes": [
+        "Violet",
+        "Cyclamen",
+        "Jasmine"
+      ],
+      "baseNotes": [
+        "Black Amber",
+        "Vetiver",
+        "Musk"
+      ],
+      "occasions": [
+        "Casual",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 26,
+      "projection": 3
+    },
+    {
+      "id": "mojave-ghost",
+      "name": "Mojave Ghost",
+      "brand": "Byredo",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#E8E0D0",
+      "topNotes": [
+        "Ambrette",
+        "Sapodilla"
+      ],
+      "middleNotes": [
+        "Magnolia",
+        "Sandalwood"
+      ],
+      "baseNotes": [
+        "Cedar",
+        "Ambergris"
+      ],
+      "occasions": [
+        "Casual",
+        "Office",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 28,
+      "projection": 3
+    },
+    {
+      "id": "br540-extrait",
+      "name": "Baccarat Rouge 540 Extrait",
+      "brand": "Maison Francis Kurkdjian",
+      "concentration": "Extrait",
+      "scentFamily": "Amber",
+      "accentHex": "#B8860B",
+      "topNotes": [
+        "Bitter Almond",
+        "Saffron"
+      ],
+      "middleNotes": [
+        "Egyptian Jasmine",
+        "Cedar"
+      ],
+      "baseNotes": [
+        "Fir Resin",
+        "Musk"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 24,
+      "projection": 5
+    },
+    {
+      "id": "grand-soir",
+      "name": "Grand Soir",
+      "brand": "Maison Francis Kurkdjian",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#4A2A10",
+      "topNotes": [
+        "Lavender"
+      ],
+      "middleNotes": [
+        "Amber",
+        "Vanilla"
+      ],
+      "baseNotes": [
+        "Benzoin",
+        "Tonka"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Formal"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 18,
+      "projection": 5
+    },
+    {
+      "id": "oud-satin-mood",
+      "name": "Oud Satin Mood",
+      "brand": "Maison Francis Kurkdjian",
+      "concentration": "EDP",
+      "scentFamily": "Oud",
+      "accentHex": "#5A1A3A",
+      "topNotes": [
+        "Violet",
+        "Rose"
+      ],
+      "middleNotes": [
+        "Oud",
+        "Bulgarian Rose"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Amber",
+        "Tonka"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 20,
+      "projection": 5
+    },
+    {
+      "id": "aqua-universalis",
+      "name": "Aqua Universalis",
+      "brand": "Maison Francis Kurkdjian",
+      "concentration": "EDT",
+      "scentFamily": "Fresh",
+      "accentHex": "#F5F8FA",
+      "topNotes": [
+        "Bergamot",
+        "Lemon",
+        "Lime"
+      ],
+      "middleNotes": [
+        "Hedione",
+        "Sweet Pea",
+        "Rose"
+      ],
+      "baseNotes": [
+        "Musk",
+        "Woody notes"
+      ],
+      "occasions": [
+        "Office",
+        "Casual"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 28,
+      "projection": 2
+    },
+    {
+      "id": "la-nuit-de-lhomme",
+      "name": "La Nuit de l Homme",
+      "brand": "Yves Saint Laurent",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1A1A28",
+      "topNotes": [
+        "Cardamom",
+        "Bergamot",
+        "Lavender"
+      ],
+      "middleNotes": [
+        "Cedar",
+        "Coumarin"
+      ],
+      "baseNotes": [
+        "Vetiver",
+        "Caraway"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 4
+    },
+    {
+      "id": "lhomme",
+      "name": "L Homme",
+      "brand": "Yves Saint Laurent",
+      "concentration": "EDT",
+      "scentFamily": "Woody",
+      "accentHex": "#E8E0C8",
+      "topNotes": [
+        "Ginger",
+        "Bergamot",
+        "Lemon"
+      ],
+      "middleNotes": [
+        "Basil",
+        "White Pepper",
+        "Violet Leaf"
+      ],
+      "baseNotes": [
+        "Tonka",
+        "Vetiver",
+        "Timberwood"
+      ],
+      "occasions": [
+        "Office",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 3
+    },
+    {
+      "id": "myself",
+      "name": "MYSLF",
+      "brand": "Yves Saint Laurent",
+      "concentration": "EDP",
+      "scentFamily": "Fresh",
+      "accentHex": "#F5F5F5",
+      "topNotes": [
+        "Bergamot",
+        "Orange Blossom"
+      ],
+      "middleNotes": [
+        "Fresh notes"
+      ],
+      "baseNotes": [
+        "Musk",
+        "Woody notes"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 28,
+      "projection": 3
+    },
+    {
+      "id": "sauvage-edt",
+      "name": "Sauvage",
+      "brand": "Dior",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1B3A4A",
+      "topNotes": [
+        "Calabrian Bergamot",
+        "Pepper"
+      ],
+      "middleNotes": [
+        "Sichuan Pepper",
+        "Lavender",
+        "Vetiver"
+      ],
+      "baseNotes": [
+        "Ambroxan",
+        "Cedar",
+        "Labdanum"
+      ],
+      "occasions": [
+        "Casual",
+        "Office",
+        "NightOut"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 28,
+      "projection": 5
+    },
+    {
+      "id": "homme-intense",
+      "name": "Dior Homme Intense",
+      "brand": "Dior",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#2A2A2A",
+      "topNotes": [
+        "Lavender"
+      ],
+      "middleNotes": [
+        "Iris",
+        "Ambrette",
+        "Pear"
+      ],
+      "baseNotes": [
+        "Vetiver",
+        "Virginia Cedar"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 20,
+      "projection": 4
+    },
+    {
+      "id": "fahrenheit",
+      "name": "Fahrenheit",
+      "brand": "Dior",
+      "concentration": "EDT",
+      "scentFamily": "Woody",
+      "accentHex": "#C45A00",
+      "topNotes": [
+        "Lavender",
+        "Mandarin",
+        "Hawthorn"
+      ],
+      "middleNotes": [
+        "Nutmeg",
+        "Cedar",
+        "Violet Leaf"
+      ],
+      "baseNotes": [
+        "Leather",
+        "Vetiver",
+        "Tonka"
+      ],
+      "occasions": [
+        "Casual",
+        "NightOut"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 4
+    },
+    {
+      "id": "allure-homme-sport",
+      "name": "Allure Homme Sport",
+      "brand": "Chanel",
+      "concentration": "EDT",
+      "scentFamily": "Fresh",
+      "accentHex": "#C0D0D8",
+      "topNotes": [
+        "Orange",
+        "Sea Notes",
+        "Aldehydes"
+      ],
+      "middleNotes": [
+        "Pepper",
+        "Neroli",
+        "Cedar"
+      ],
+      "baseNotes": [
+        "Tonka",
+        "Vetiver",
+        "White Musk",
+        "Amber"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 30,
+      "projection": 4
+    },
+    {
+      "id": "egoiste",
+      "name": "Egoiste",
+      "brand": "Chanel",
+      "concentration": "EDT",
+      "scentFamily": "Woody",
+      "accentHex": "#8B0000",
+      "topNotes": [
+        "Brazilian Rosewood",
+        "Mandarin",
+        "Coriander"
+      ],
+      "middleNotes": [
+        "Damask Rose",
+        "Cinnamon"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Vanilla",
+        "Tonka",
+        "Amber"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 4
+    },
+    {
+      "id": "platinum-egoiste",
+      "name": "Platinum Egoiste",
+      "brand": "Chanel",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#C0C0C0",
+      "topNotes": [
+        "Lavender",
+        "Rosemary",
+        "Neroli"
+      ],
+      "middleNotes": [
+        "Galbanum",
+        "Clary Sage",
+        "Geranium"
+      ],
+      "baseNotes": [
+        "Oakmoss",
+        "Cedar",
+        "Sandalwood",
+        "Vetiver"
+      ],
+      "occasions": [
+        "Office",
+        "Formal",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "terre-dhermes",
+      "name": "Terre d Hermes",
+      "brand": "Hermes",
+      "concentration": "EDT",
+      "scentFamily": "Woody",
+      "accentHex": "#C45A20",
+      "topNotes": [
+        "Orange",
+        "Grapefruit"
+      ],
+      "middleNotes": [
+        "Pepper",
+        "Pelargonium",
+        "Flint"
+      ],
+      "baseNotes": [
+        "Vetiver",
+        "Cedar",
+        "Benzoin",
+        "Patchouli"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Formal"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 4
+    },
+    {
+      "id": "h24",
+      "name": "H24",
+      "brand": "Hermes",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#2A4A3A",
+      "topNotes": [
+        "Clary Sage",
+        "Narcissus"
+      ],
+      "middleNotes": [
+        "Rosewood",
+        "Sclarene"
+      ],
+      "baseNotes": [
+        "Mahogany",
+        "Oakmoss"
+      ],
+      "occasions": [
+        "Office",
+        "Casual"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 26,
+      "projection": 3
+    },
+    {
+      "id": "prada-luna-rossa-carbon",
+      "name": "Luna Rossa Carbon",
+      "brand": "Prada",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1A1A1A",
+      "topNotes": [
+        "Bergamot",
+        "Pepper"
+      ],
+      "middleNotes": [
+        "Lavender",
+        "Metallic notes"
+      ],
+      "baseNotes": [
+        "Ambroxan",
+        "Patchouli"
+      ],
+      "occasions": [
+        "Office",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 4
+    },
+    {
+      "id": "prada-lhomme",
+      "name": "L Homme Prada",
+      "brand": "Prada",
+      "concentration": "EDT",
+      "scentFamily": "Woody",
+      "accentHex": "#F5F0E8",
+      "topNotes": [
+        "Neroli",
+        "Black Pepper",
+        "Carrot Seed"
+      ],
+      "middleNotes": [
+        "Iris",
+        "Geranium",
+        "Mate"
+      ],
+      "baseNotes": [
+        "Patchouli",
+        "Amber",
+        "Cedar",
+        "Sandalwood"
+      ],
+      "occasions": [
+        "Office",
+        "Formal"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "colonia",
+      "name": "Colonia",
+      "brand": "Acqua di Parma",
+      "concentration": "EDC",
+      "scentFamily": "Fresh",
+      "accentHex": "#F5E6C8",
+      "topNotes": [
+        "Lemon",
+        "Orange",
+        "Bergamot"
+      ],
+      "middleNotes": [
+        "Lavender",
+        "Rosemary",
+        "Rose",
+        "Verbena"
+      ],
+      "baseNotes": [
+        "Vetiver",
+        "Sandalwood",
+        "Patchouli"
+      ],
+      "occasions": [
+        "Office",
+        "Casual",
+        "Formal"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 28,
+      "projection": 2
+    },
+    {
+      "id": "stronger-with-you",
+      "name": "Stronger With You",
+      "brand": "Giorgio Armani",
+      "concentration": "EDT",
+      "scentFamily": "Gourmand",
+      "accentHex": "#4A2018",
+      "topNotes": [
+        "Chestnut",
+        "Pink Pepper",
+        "Violet Leaves"
+      ],
+      "middleNotes": [
+        "Sage",
+        "Lavender"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Tonka",
+        "Suede"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Casual"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 20,
+      "projection": 4
+    },
+    {
+      "id": "code-parfum",
+      "name": "Armani Code Parfum",
+      "brand": "Giorgio Armani",
+      "concentration": "Parfum",
+      "scentFamily": "Amber",
+      "accentHex": "#0A0A12",
+      "topNotes": [
+        "Bergamot",
+        "Apple",
+        "Lemon"
+      ],
+      "middleNotes": [
+        "Tonka",
+        "Lavender"
+      ],
+      "baseNotes": [
+        "Tonka Absolute",
+        "Cedar",
+        "Patchouli"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 4
+    },
+    {
+      "id": "le-male-elixir",
+      "name": "Le Male Elixir",
+      "brand": "Jean Paul Gaultier",
+      "concentration": "Parfum",
+      "scentFamily": "Gourmand",
+      "accentHex": "#1A1A3A",
+      "topNotes": [
+        "Lavender",
+        "Mint",
+        "Bergamot"
+      ],
+      "middleNotes": [
+        "Vanilla",
+        "Benzoin"
+      ],
+      "baseNotes": [
+        "Honey",
+        "Tobacco",
+        "Woody notes"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 20,
+      "projection": 5
+    },
+    {
+      "id": "ultra-male",
+      "name": "Ultra Male",
+      "brand": "Jean Paul Gaultier",
+      "concentration": "EDT",
+      "scentFamily": "Gourmand",
+      "accentHex": "#4A0A6A",
+      "topNotes": [
+        "Bergamot",
+        "Pear",
+        "Mint",
+        "Lavender"
+      ],
+      "middleNotes": [
+        "Cinnamon",
+        "Caramel"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Amber",
+        "Woods"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 4
+    },
+    {
+      "id": "invictus",
+      "name": "Invictus",
+      "brand": "Paco Rabanne",
+      "concentration": "EDT",
+      "scentFamily": "Fresh",
+      "accentHex": "#C0C8D0",
+      "topNotes": [
+        "Grapefruit",
+        "Marine notes",
+        "Mandarin"
+      ],
+      "middleNotes": [
+        "Bay Leaf",
+        "Jasmine"
+      ],
+      "baseNotes": [
+        "Guaiac Wood",
+        "Oakmoss",
+        "Patchouli",
+        "Ambergris"
+      ],
+      "occasions": [
+        "Casual",
+        "NightOut"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 30,
+      "projection": 4
+    },
+    {
+      "id": "1-million",
+      "name": "1 Million",
+      "brand": "Paco Rabanne",
+      "concentration": "EDT",
+      "scentFamily": "Amber",
+      "accentHex": "#D4AF37",
+      "topNotes": [
+        "Grapefruit",
+        "Mint",
+        "Blood Mandarin"
+      ],
+      "middleNotes": [
+        "Rose",
+        "Cinnamon"
+      ],
+      "baseNotes": [
+        "White Leather",
+        "Blond Woods",
+        "Amber"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 4
+    },
+    {
+      "id": "phantom",
+      "name": "Phantom",
+      "brand": "Paco Rabanne",
+      "concentration": "EDT",
+      "scentFamily": "Gourmand",
+      "accentHex": "#2A8A4A",
+      "topNotes": [
+        "Lemon",
+        "Lavender"
+      ],
+      "middleNotes": [
+        "Vetiver",
+        "Patchouli"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Woody notes"
+      ],
+      "occasions": [
+        "Casual",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 28,
+      "projection": 3
+    },
+    {
+      "id": "bad-boy",
+      "name": "Bad Boy",
+      "brand": "Carolina Herrera",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1A1A1A",
+      "topNotes": [
+        "Bergamot",
+        "White Pepper",
+        "Red Pepper"
+      ],
+      "middleNotes": [
+        "Sage",
+        "Cedar"
+      ],
+      "baseNotes": [
+        "Tonka",
+        "Cacao",
+        "Amber"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 4
+    },
+    {
+      "id": "legend",
+      "name": "Legend",
+      "brand": "Montblanc",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1A2A3A",
+      "topNotes": [
+        "Lavender",
+        "Pineapple",
+        "Bergamot"
+      ],
+      "middleNotes": [
+        "Apple",
+        "Rose",
+        "Dried Fruits"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Tonka",
+        "Oakmoss"
+      ],
+      "occasions": [
+        "Office",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 3
+    },
+    {
+      "id": "man-in-black",
+      "name": "Man in Black",
+      "brand": "Bvlgari",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#1A0A0A",
+      "topNotes": [
+        "Rum",
+        "Tobacco",
+        "Spices"
+      ],
+      "middleNotes": [
+        "Leather",
+        "Iris",
+        "Tuberose"
+      ],
+      "baseNotes": [
+        "Tonka",
+        "Guarana",
+        "Benzoin"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date",
+        "Formal"
+      ],
+      "idealTempMinC": 2,
+      "idealTempMaxC": 18,
+      "projection": 4
+    },
+    {
+      "id": "tygar",
+      "name": "Tygar",
+      "brand": "Bvlgari",
+      "concentration": "EDP",
+      "scentFamily": "Fresh",
+      "accentHex": "#E8F0A0",
+      "topNotes": [
+        "Grapefruit"
+      ],
+      "middleNotes": [
+        "Ginger",
+        "Black Pepper Leaf"
+      ],
+      "baseNotes": [
+        "Ambergris",
+        "Vetiver"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 30,
+      "projection": 4
+    },
+    {
+      "id": "valentino-uomo",
+      "name": "Valentino Uomo",
+      "brand": "Valentino",
+      "concentration": "EDT",
+      "scentFamily": "Gourmand",
+      "accentHex": "#4A2010",
+      "topNotes": [
+        "Bergamot",
+        "Myrtle"
+      ],
+      "middleNotes": [
+        "Coffee",
+        "Hazelnut",
+        "Chocolate"
+      ],
+      "baseNotes": [
+        "Leather",
+        "Cedar",
+        "Vanilla"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 20,
+      "projection": 4
+    },
+    {
+      "id": "born-in-roma",
+      "name": "Born in Roma Uomo",
+      "brand": "Valentino",
+      "concentration": "EDT",
+      "scentFamily": "Aromatic",
+      "accentHex": "#1A1A2A",
+      "topNotes": [
+        "Violet Leaf",
+        "Salt"
+      ],
+      "middleNotes": [
+        "Lavender"
+      ],
+      "baseNotes": [
+        "Vetiver",
+        "Woody notes"
+      ],
+      "occasions": [
+        "Casual",
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 26,
+      "projection": 4
+    },
+    {
+      "id": "homme-ideal",
+      "name": "Homme Ideal",
+      "brand": "Guerlain",
+      "concentration": "EDT",
+      "scentFamily": "Gourmand",
+      "accentHex": "#C45A4A",
+      "topNotes": [
+        "Citrus",
+        "Rosemary",
+        "Pink Pepper"
+      ],
+      "middleNotes": [
+        "Almond"
+      ],
+      "baseNotes": [
+        "Leather",
+        "Cedar",
+        "Vetiver"
+      ],
+      "occasions": [
+        "Date",
+        "Office",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "habit-rouge",
+      "name": "Habit Rouge",
+      "brand": "Guerlain",
+      "concentration": "EDT",
+      "scentFamily": "Amber",
+      "accentHex": "#8B1A1A",
+      "topNotes": [
+        "Citrus",
+        "Bergamot",
+        "Lemon",
+        "Basil"
+      ],
+      "middleNotes": [
+        "Rose",
+        "Jasmine",
+        "Carnation",
+        "Sandalwood"
+      ],
+      "baseNotes": [
+        "Vanilla",
+        "Benzoin",
+        "Labdanum",
+        "Leather",
+        "Amber"
+      ],
+      "occasions": [
+        "Formal",
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 4
+    },
+    {
+      "id": "halfeti",
+      "name": "Halfeti",
+      "brand": "Penhaligons",
+      "concentration": "EDP",
+      "scentFamily": "Oud",
+      "accentHex": "#2A0A1A",
+      "topNotes": [
+        "Grapefruit",
+        "Artemisia",
+        "Cypress",
+        "Cardamom",
+        "Saffron"
+      ],
+      "middleNotes": [
+        "Rose",
+        "Jasmine",
+        "Nutmeg"
+      ],
+      "baseNotes": [
+        "Oud",
+        "Cedar",
+        "Leather",
+        "Tonka",
+        "Vanilla",
+        "Amber",
+        "Musk"
+      ],
+      "occasions": [
+        "NightOut",
+        "Formal",
+        "Date"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 20,
+      "projection": 5
+    },
+    {
+      "id": "beau-de-jour",
+      "name": "Beau de Jour",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Aromatic",
+      "accentHex": "#E8E0D0",
+      "topNotes": [
+        "Lavender Absolute",
+        "Rosemary"
+      ],
+      "middleNotes": [
+        "Oakmoss",
+        "Geranium"
+      ],
+      "baseNotes": [
+        "Patchouli",
+        "Amber"
+      ],
+      "occasions": [
+        "Office",
+        "Formal"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "costa-azzurra",
+      "name": "Costa Azzurra",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#2A5A6A",
+      "topNotes": [
+        "Driftwood",
+        "Seaweed",
+        "Lemon"
+      ],
+      "middleNotes": [
+        "Cypress",
+        "Cardamom",
+        "Myrrh"
+      ],
+      "baseNotes": [
+        "Oak Absolute",
+        "Vetiver",
+        "Incense"
+      ],
+      "occasions": [
+        "Casual"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 28,
+      "projection": 3
+    },
+    {
+      "id": "neroli-portofino",
+      "name": "Neroli Portofino",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Fresh",
+      "accentHex": "#F5F8FA",
+      "topNotes": [
+        "Bergamot",
+        "Mandarin",
+        "Lemon",
+        "Lavender"
+      ],
+      "middleNotes": [
+        "Neroli",
+        "Jasmine",
+        "Orange Flower"
+      ],
+      "baseNotes": [
+        "Ambrette",
+        "Angelica",
+        "Amber"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 15,
+      "idealTempMaxC": 32,
+      "projection": 3
+    },
+    {
+      "id": "fucking-fabulous",
+      "name": "Fucking Fabulous",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#E8E0D8",
+      "topNotes": [
+        "Lavender",
+        "Clary Sage"
+      ],
+      "middleNotes": [
+        "Leather",
+        "Orris",
+        "Scotch Whisky"
+      ],
+      "baseNotes": [
+        "Tonka",
+        "Amber",
+        "White Woods"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 20,
+      "projection": 4
+    },
+    {
+      "id": "lost-cherry",
+      "name": "Lost Cherry",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Gourmand",
+      "accentHex": "#8B0A2A",
+      "topNotes": [
+        "Black Cherry",
+        "Cherry Liqueur",
+        "Bitter Almond"
+      ],
+      "middleNotes": [
+        "Turkish Rose",
+        "Jasmine Sambac"
+      ],
+      "baseNotes": [
+        "Peru Balsam",
+        "Tonka",
+        "Sandalwood"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 4
+    },
+    {
+      "id": "bitter-peach",
+      "name": "Bitter Peach",
+      "brand": "Tom Ford",
+      "concentration": "EDP",
+      "scentFamily": "Gourmand",
+      "accentHex": "#E8A060",
+      "topNotes": [
+        "Peach",
+        "Blood Orange",
+        "Cardamom",
+        "Cognac"
+      ],
+      "middleNotes": [
+        "Jasmine",
+        "Davana",
+        "Coriander",
+        "Caramel"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Vanilla",
+        "Tonka",
+        "Cashmeran"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 4
+    },
+    {
+      "id": "cadeau",
+      "name": "Cadeau",
+      "brand": "Nishane",
+      "concentration": "Extrait",
+      "scentFamily": "Woody",
+      "accentHex": "#C4A060",
+      "topNotes": [
+        "Bergamot",
+        "Pink Pepper"
+      ],
+      "middleNotes": [
+        "Cedar",
+        "Violet"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Musk"
+      ],
+      "occasions": [
+        "Office",
+        "Casual"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 3
+    },
+    {
+      "id": "hacivat",
+      "name": "Hacivat",
+      "brand": "Nishane",
+      "concentration": "Extrait",
+      "scentFamily": "Woody",
+      "accentHex": "#2A4A2A",
+      "topNotes": [
+        "Pineapple",
+        "Grapefruit",
+        "Bergamot"
+      ],
+      "middleNotes": [
+        "Cedar",
+        "Patchouli"
+      ],
+      "baseNotes": [
+        "Oakmoss",
+        "Woody notes"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 28,
+      "projection": 5
+    },
+    {
+      "id": "ani",
+      "name": "Ani",
+      "brand": "Nishane",
+      "concentration": "Extrait",
+      "scentFamily": "Gourmand",
+      "accentHex": "#E8D0A0",
+      "topNotes": [
+        "Bergamot",
+        "Pink Pepper",
+        "Ginger"
+      ],
+      "middleNotes": [
+        "Vanilla",
+        "Benzoin"
+      ],
+      "baseNotes": [
+        "Sandalwood",
+        "Amber",
+        "Cedar"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 22,
+      "projection": 4
+    },
+    {
+      "id": "african-leather",
+      "name": "African Leather",
+      "brand": "Memo Paris",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#3A2A1A",
+      "topNotes": [
+        "Cardamom",
+        "Bergamot",
+        "Geranium"
+      ],
+      "middleNotes": [
+        "Leather",
+        "Cumin"
+      ],
+      "baseNotes": [
+        "Patchouli",
+        "Vetiver",
+        "Musk"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date"
+      ],
+      "idealTempMinC": 5,
+      "idealTempMaxC": 24,
+      "projection": 4
+    },
+    {
+      "id": "italian-leather",
+      "name": "Italian Leather",
+      "brand": "Memo Paris",
+      "concentration": "EDP",
+      "scentFamily": "Woody",
+      "accentHex": "#C45A30",
+      "topNotes": [
+        "Green Tomato Leaf",
+        "Birch"
+      ],
+      "middleNotes": [
+        "Leather",
+        "Vanilla"
+      ],
+      "baseNotes": [
+        "Tonka",
+        "Heliotrope"
+      ],
+      "occasions": [
+        "Casual",
+        "Date"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 26,
+      "projection": 3
+    },
+    {
+      "id": "side-effect",
+      "name": "Side Effect",
+      "brand": "Initio",
+      "concentration": "EDP",
+      "scentFamily": "Gourmand",
+      "accentHex": "#4A2010",
+      "topNotes": [
+        "Rum",
+        "Cinnamon",
+        "Saffron"
+      ],
+      "middleNotes": [
+        "Tobacco",
+        "Vanilla"
+      ],
+      "baseNotes": [
+        "Woody notes",
+        "Hedione"
+      ],
+      "occasions": [
+        "NightOut",
+        "Date"
+      ],
+      "idealTempMinC": 2,
+      "idealTempMaxC": 18,
+      "projection": 5
+    },
+    {
+      "id": "oud-for-greatness",
+      "name": "Oud for Greatness",
+      "brand": "Initio",
+      "concentration": "EDP",
+      "scentFamily": "Oud",
+      "accentHex": "#1A0A0A",
+      "topNotes": [
+        "Saffron",
+        "Nutmeg",
+        "Lavender"
+      ],
+      "middleNotes": [
+        "Oud",
+        "Patchouli"
+      ],
+      "baseNotes": [
+        "Musk"
+      ],
+      "occasions": [
+        "NightOut",
+        "Formal"
+      ],
+      "idealTempMinC": 0,
+      "idealTempMaxC": 20,
+      "projection": 5
+    },
+    {
+      "id": "atomic-rose",
+      "name": "Atomic Rose",
+      "brand": "Initio",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#C41A4A",
+      "topNotes": [
+        "Rose",
+        "Hedione",
+        "Pink Pepper"
+      ],
+      "middleNotes": [
+        "Turkish Rose",
+        "Bulgarian Rose"
+      ],
+      "baseNotes": [
+        "Amber",
+        "Musks"
+      ],
+      "occasions": [
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 8,
+      "idealTempMaxC": 24,
+      "projection": 4
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance",
+      "brand": "Al Haramain",
+      "concentration": "EDP",
+      "scentFamily": "Fresh",
+      "accentHex": "#E8F0E0",
+      "topNotes": [
+        "Bergamot",
+        "Lemon",
+        "Grapefruit"
+      ],
+      "middleNotes": [
+        "Rose",
+        "Jasmine"
+      ],
+      "baseNotes": [
+        "Musk",
+        "Woody notes",
+        "Ambergris"
+      ],
+      "occasions": [
+        "Casual",
+        "Office"
+      ],
+      "idealTempMinC": 12,
+      "idealTempMaxC": 28,
+      "projection": 4
+    },
+    {
+      "id": "amber-oud-gold",
+      "name": "Amber Oud Gold Edition",
+      "brand": "Al Haramain",
+      "concentration": "EDP",
+      "scentFamily": "Amber",
+      "accentHex": "#D4AF37",
+      "topNotes": [
+        "Bergamot",
+        "Green Notes"
+      ],
+      "middleNotes": [
+        "Melon",
+        "Pineapple",
+        "Amber"
+      ],
+      "baseNotes": [
+        "Woody notes",
+        "Musk",
+        "Vanilla"
+      ],
+      "occasions": [
+        "Casual",
+        "Date",
+        "NightOut"
+      ],
+      "idealTempMinC": 10,
+      "idealTempMaxC": 28,
+      "projection": 5
+    }
+  ]
+}
